@@ -24,7 +24,16 @@ o sistema.
   chute e leitura de gabarito que valem para aquela banca.
 - **Redação pelos 10 resumões**: 10 temas prováveis com dados e fontes,
   rotina de releitura e avaliação pelos critérios do edital.
-- **Checklists de reta final**: 1 semana, véspera e dia da prova.
+- **Checklists de reta final**: 1 semana, véspera e dia da prova — com o
+  dia a dia da última semana (E-D, tática dos feras, P&R, fichas).
+- **Ritmo de estudos (v2)**: pirâmide das 12h e ciclo de estudos com pesos
+  por matéria; sistema de revisões (1-1-1, E-D, revisão diária, roda da
+  revisão); questões e simulados com a meta 80L; fichas (papel, tablet,
+  videoaula) e P&R; leitura dinâmica nos materiais certos.
+- **Mapas mentais (v2)**: construção pelas leis (palavras-chave, cores,
+  imagens), Bloom/Flow e surfe mental, memorização e revisão com mapas,
+  planejamento semanal, FreeMind e MindMeister, apresentações, reuniões e
+  eventos (5W2H).
 
 ## O que ela NÃO faz
 
@@ -40,8 +49,11 @@ Método extraído do curso "Guia Prático para Passar em Concurso Público em
 1 Ano" (Caleb Dionísio), a partir das transcrições das 32 aulas, com o
 módulo de bancas atualizado por pesquisa em 01/12/2026 (ESAF extinta em
 01/01/2019; CESPE renomeada Cebraspe em 2013; FGV, Cesgranrio, Vunesp,
-Quadrix, AOCP, IBFC e CNU 2024–2025 incluídos). v1 cobre só o curso 485;
-o enriquecimento com outros cursos do mesmo segmento vem na v2.
+Quadrix, AOCP, IBFC e CNU 2024–2025 incluídos). **v2 (02/12/2026):**
+enriquecida com ritmo de estudos e mapas mentais, a partir das transcrições
+de dois cursos complementares do mesmo segmento (45 + 27 aulas); nomes
+desses cursos e de seus autores não aparecem na skill. Detalhes em
+`references/ritmo.md` e `references/mapas-mentais.md`.
 
 ## Uso
 

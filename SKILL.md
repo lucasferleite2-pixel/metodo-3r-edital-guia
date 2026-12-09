@@ -1,6 +1,6 @@
 ---
 name: metodo-3r-edital-guia
-description: Use when a Brazilian user is preparing for a concurso público (public exam) and needs a study method: building an hour-by-hour study plan, turning an edital into an edital-guia, making a tabela de prazos for a law, running the 3R cycle (resumos, revisões, resolução de questões), diagnosing their level and setting ladder goals, playing a specific banca (Cebraspe, FCC, FGV, Cesgranrio, Vunesp, Quadrix, AOCP, IBFC, CNU), preparing the redação with the 10 resumões method, running the final-week checklists, or deciding whether a cursinho is worth it. Also use for study rhythm (pirâmide das 12h, ciclo de estudos, sistema de revisões 1-1-1/E-D/roda, fichas, leitura dinâmica, questões e simulados com a meta 80L) and for mind maps (construção, memorização, revisão e planejamento com mapas mentais, FreeMind/MindMeister). Method only — it does not teach exam subjects and does not promise approval.
+description: Use when a Brazilian user is preparing for a concurso público (public exam) and needs a study method: building an hour-by-hour study plan, turning an edital into an edital-guia, making a tabela de prazos for a law, running the 3R cycle (resumos, revisões, resolução de questões), diagnosing their level and setting ladder goals, playing a specific banca (Cebraspe, FCC, FGV, Cesgranrio, Vunesp, Quadrix, AOCP, IBFC, CNU), preparing the redação with the 10 resumões method, running the final-week checklists, or deciding whether a cursinho is worth it. Also use for study rhythm (pirâmide das 12h, ciclo de estudos, sistema de revisões 1-1-1/E-D/roda, fichas, leitura dinâmica, questões e simulados com a meta 80L) and for mind maps (construção, memorização, revisão e planejamento com mapas mentais, FreeMind/MindMeister, mapas digitais no XMind, leitura em dois modos com revisão espaçada e mapas mentais para estudo e memorização). Method only — it does not teach exam subjects and does not promise approval.
 ---
 
 # Método 3R + Edital-Guia — concursos públicos
@@ -23,8 +23,9 @@ revisões) e mapas mentais (construção, memorização, revisão, planejamento)
 a partir das transcrições de dois cursos complementares do mesmo segmento
 (45 + 27 aulas) — ver `references/ritmo.md` e
 `references/mapas-mentais.md`. Nomes desses cursos e de seus autores não
-aparecem na skill. Procedimentos detalhados e templates estão em
-`references/`.
+aparecem na skill.
+
+**v3 (08/12/2026):** mapas mentais enriquecidos com mais duas fontes — a revolução no estudo e na memorização (38 aulas) e os mapas digitais no XMind com aplicações (30 aulas) — ver `references/revolucao.md` e `references/mapas-mentais-xmind.md`. Nomes desses cursos e de seus autores não aparecem na skill. Procedimentos detalhados e templates estão em `references/`.
 
 **Princípio central: método, não promessa.** O próprio autor do curso
 condiciona a ideia de "aprovado em 1 ano" à abertura de editais e à dedicação
@@ -329,6 +330,9 @@ para planejar a semana e organizar apresentações.
 8. **Reuniões e eventos:** mapa mensal por departamento/semana com nuvem
    para pendências; dividir tarefas exportando um ramo como mapa próprio e
    importando de volta; eventos pelo 5W2H.
+9. **Dois modos de leitura e revisão espaçada:** ver `references/mapas-mentais-xmind.md` (§ 4 e § 2). **Reconhecimento** (só as ideias de 1º nível, sentido horário) para revisão rápida; **aprofundamento** (nível a nível, com o material original) para revisão detalhada. Combinar com a curva do esquecimento: dia 2, reconhecimento; dia 4, aprofundamento; a partir do dia 10, 3 reconhecimentos para 1 aprofundamento.
+10. **Mapas digitais no XMind:** ver `references/mapas-mentais-xmind.md` (§ 5–6). Instalar (versão gratuita basta, segundo o curso-fonte — verificar a situação atual); comandos (Tab = filho, Enter = irmão, Ctrl+L = relacionamento); imagens (Ctrl+I), notas (F4), comentários, etiquetas, marcadores, links (Ctrl+H) e anexos (o arquivo vai dentro do mapa — usar quando o mapa for enviado); filtros rápido e avançado; exportar (texto, HTML, PNG/SVG, FreeMind). Aplicações: resumo de aula com perguntas de orientação; resumo de livro em 3 passos (pré-leitura com perguntas → leitura ativa desenhando o mapa → revisão explicando cada tópico, com folha complementar por tópico via Ctrl+Alt+T); estruturação de conteúdo (tópicos no mapa, texto nas notas, exportar); geração de ideias sem julgamento, com filtragem no dia seguinte e prós/contras; planejamento pessoal (modelo semanal por áreas/dias) e de projetos (1 objetivo por projeto, metas quantificadas com prazo, ações).
+11. **Revolução no estudo e na memorização:** ver `references/revolucao.md`. Três usos (organizar ideias, raciocinar, estudar e memorizar — cada um com suas sutilezas); sair da anotação linear para a irradiante; novo molde de pensamento; as peças do mapa de estudo (estrutura, órgãos e alma); gatilhos, hipergatilho e reverberação; o passo a passo de construção em 8 passos; quando usar e quando não usar mapas mentais; tratar os mapas como patrimônio intelectual (reincorporação e catapulta).
 
 ## Como gerar a tabela de prazos de uma lei
 
@@ -465,6 +469,7 @@ não faz milagre".
   registrada: o curso-fonte de ritmo monta o PDF de trabalho da lei com o
   texto completo; esta skill mantém a regra da v1 (versão compilada) — a
   regra da skill prevalece.
+- **v3 (08/12/2026):** mapas mentais enriquecidos com mais 68 transcrições de dois cursos complementares do mesmo segmento (38 + 30 aulas). Revolução: 6 lições sem transcrição (05, 08, 11, 18, 27, 41 — os .txt correspondentes são enunciados de exercícios, não transcrições; a 18 não tem arquivo nenhum) e loops de alucinação do Whisper descartados nas lições 01, 07, 09, 14, 22 e 42 (registrados em `references/revolucao.md` § 12). XMind: trechos corrompidos por alucinação do Whisper foram descartados (contagem numerada no fim de "Regras básicas II"; repetição de "O que é o Bram Sturm?" em "Geração de ideias"; "por exemplo" repetido em "Filtrando tópicos"; frase repetida em "Estruturação de conteúdos"); "Bram Sturm" é erro de transcrição de brainstorm. Os números de retenção ("15% após 3 dias", "1–2% no longo prazo") e da curva do esquecimento são afirmações dos autores dos cursos-fonte, não verificados de forma independente. Ferramentas e versões são as da época dos cursos (XMind 8) — verificar a situação atual antes de recomendar.
 - **Fora da skill, por decisão:** rateio de material pago; técnicas de
   chute 6 e 7 (boato admitido pelo autor); qualquer recomendação de drogas
   ou medicamentos para desempenho (só o aviso contra); estatísticas
